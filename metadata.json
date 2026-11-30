@@ -1,0 +1,6 @@
+{
+  "name": "CyShield — Prompt Injection Detector",
+  "description": "Single-page security console for inspecting text and URLs for prompt injection attacks via Llama Prompt Guard 2.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
